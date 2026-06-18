@@ -50,3 +50,7 @@ npm run preview
 ## Notes
 
 The project name still uses `react_redux`, but the current UI is a calculator rather than a Redux counter demo.
+
+## output
+
+<img width="1018" height="736" alt="image" src="https://github.com/user-attachments/assets/e18d6965-ead4-455f-9334-9817d29fac62" />
