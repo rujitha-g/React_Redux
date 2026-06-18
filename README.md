@@ -1,16 +1,52 @@
-# React + Vite
+# React Redux Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small Vite + React project that calculates a total amount from two values:
 
-Currently, two official plugins are available:
+- `Count`
+- `Amount`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The app displays the live result of `Count x Amount` and updates instantly as you type.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Clean calculator-style UI
+- Live total calculation
+- Responsive layout for desktop and mobile
+- Built with React and Vite
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build the project:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+- `src/main.jsx` - app entry point
+- `src/App.jsx` - root app component
+- `src/redux/Counter.jsx` - calculator UI and logic
+- `src/index.css` - global styling for the calculator layout
+
+## Notes
+
+The project name still uses `react_redux`, but the current UI is a calculator rather than a Redux counter demo.
